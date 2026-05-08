@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
